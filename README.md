@@ -10,4 +10,3 @@ This project is licensed under the [PolyForm Noncommercial License 1.0.0](https:
 - **Commercial use:** Businesses and any paid or commercial use require a separate commercial license. Email `puttagunta.aman@gmail.com` for commercial licensing inquiries.
 
 Required Notice: Copyright 2026 Aman Puttagunta (https://github.com/CatmanduKSP/TopoFDM.git)
-
