@@ -1,5 +1,5 @@
 # TopoFDM
-An FDM slicer that can do topology optimization, accounting for the anisotropic strength of 3d printed materials.
+An FDM slicer that can do topology optimization, accounting for the anisotropic strength of 3d printed materials, a flatpack optimizer that can optimize for weight and packing density, accounting for anisotropic materials, and a general topology optimizer for other manufacturing methods.
 
 
 ## License
